@@ -58,3 +58,10 @@ Python was used to create:
 ## Project Objective
 
 The objective of this project is to develop practical data analysis skills and transform raw sales data into meaningful business insights using SQL, Python, and Power BI.
+## Dashboard Preview
+
+### Page 1 – Sales Overview
+![Sales Dashboard](images/dashboard_page1.png)
+
+### Page 2 – Sales Analysis
+![Sales Analysis](images/dashboard_page2.png)
